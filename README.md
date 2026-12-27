@@ -1,4 +1,4 @@
-<a href="https://saano-io.pages.dev/"><img src="hero-festive.svg" alt="SAANO AI Networks: evidence-locked root cause for mobile networks. Founder Frutos Kamanzi." width="100%"></a>
+<a href="https://saano-io.pages.dev/"><img src="hero-festive.svg" alt="SAANO AI Networks. Your next outage, found first: weak points in networks and payments, ranked by the money at risk. If one fails, cause, fix and rollback in 3 working days. Founder Frutos Kamanzi." width="100%"></a>
 
 <p align="center">
   <a href="https://saano-io.pages.dev/"><img src="https://img.shields.io/badge/SAANO-Visit%20the%20site-F5A623?style=for-the-badge&labelColor=0B1426" alt="Visit the SAANO site"></a>
@@ -8,17 +8,21 @@
   <a href="https://www.linkedin.com/company/saano-ai-networks/"><img src="https://img.shields.io/badge/LinkedIn-SAANO%20AI%20Networks-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B1426" alt="SAANO on LinkedIn"></a>
 </p>
 
-### SAANO finds where your network broke first, proves why, and hands you the fix
+### Your next outage, found first, in networks and payments
 
 Official website: **https://saano-io.pages.dev/**
 
-**[SAANO AI Networks](https://saano-io.pages.dev/)** (SAANO AI NETWORKS LTD, Kigali, Rwanda) is the company behind **Isaano**, an evidence-locked root-cause engine, and [235 telecom tools](https://saano-io.pages.dev/tools/), all open to try in your browser, with further checks for banks, insurers, utilities, transport and government. Founder **Frutos Kamanzi** spent 18+ years inside MTN, Tigo and Airtel networks in Rwanda, mainly on ZTE and Ericsson, with Nokia in managed services and Huawei alongside, from 2G CS core to 5G SA, IMS/VoLTE and signalling.
+**[SAANO AI Networks](https://saano-io.pages.dev/)** (SAANO AI NETWORKS LTD, Kigali, Rwanda) looks for the next failure in a network or a payment service before customers notice it, puts a figure on it from your own records, and writes down what to change first, with its rollback. If something still fails, the cause, the fix and its rollback come in writing in 3 working days.
+
+**Networks:** devices and SIM, radio, transport, core, IMS and VoLTE, signalling, roaming, security and site energy. **Payments:** mobile money, cards, failed payments, settlement, SIM-swap risk, one-time codes, agent float and ATM uptime.
+
+Behind it: **Isaano**, an evidence-locked root-cause engine, [235 telecom tools](https://saano-io.pages.dev/tools/) and nine checks for banks and payments, all open to try in your browser. Founder **Frutos Kamanzi** spent 18+ years inside MTN, Tigo and Airtel networks in Rwanda, mainly on ZTE and Ericsson, with Nokia in managed services and Huawei alongside, from 2G CS core to 5G SA, IMS/VoLTE, signalling, prepaid charging and billing.
 
 > If a tool here saves you time, **[star SectorMap](https://github.com/saano-io/SectorMap)**, the free cell-list-to-sector-map tool, so other RF engineers can find it.
 
-<a href="https://saano-io.pages.dev/?via=gh-case#prices"><img src="case-festive.svg" alt="One case, three days: send one file; day 1 first deviation, day 2 cause proven, day 3 written report with fix, rollback and checks. RWF 1,500,000 or USD 1,000." width="100%"></a>
+<a href="https://saano-io.pages.dev/?via=gh-case#prices"><img src="case-festive.svg" alt="Two ways in, both at a fixed price. Before it fails: the Next Outage Review ranks the weak points of one network or one payment service by money at risk in 5 working days, RWF 2,500,000 or USD 1,700. If one still fails: an incident root cause in 3 working days, RWF 1,500,000 or USD 1,000." width="100%"></a>
 
-**[Fixed prices](https://saano-io.pages.dev/#prices):** Next Outage Review, your weak points ranked by money at risk, in 5 working days RWF 2,500,000 (USD 1,700) · root cause in 3 days RWF 1,500,000 (USD 1,000) · VoLTE and 3G switch-off pilot RWF 2,500,000 (USD 1,700) · energy baseline and MRV RWF 5,000,000 (USD 3,300) · 5G hands-on training RWF 2,000,000 (USD 1,300). All the tools open on the site: RWF 300,000 a month per organisation, USD 200 outside Rwanda, cancel any month. [Field answers](https://saano-io.pages.dev/answers/) on VoLTE, EPS fallback, 5G registration and the 3G switch-off. Book: [The Evidence-Locked Telecom RCA Field Guide](https://leanpub.com/telecom-rca-field-guide) on Leanpub.
+**[Fixed prices](https://saano-io.pages.dev/#prices):** Next Outage Review, one network or one payment service, weak points ranked by money at risk, in 5 working days RWF 2,500,000 (USD 1,700) · incident root cause in 3 working days RWF 1,500,000 (USD 1,000) · VoLTE and 3G switch-off pilot RWF 2,500,000 (USD 1,700) · energy baseline and MRV RWF 5,000,000 (USD 3,300) · 5G hands-on training RWF 2,000,000 (USD 1,300). All the tools open on the site: RWF 300,000 a month per organisation, USD 200 outside Rwanda, cancel any month. [Field answers](https://saano-io.pages.dev/answers/) on VoLTE, EPS fallback, 5G registration and the 3G switch-off. Book: [The Evidence-Locked Telecom RCA Field Guide](https://leanpub.com/telecom-rca-field-guide) on Leanpub.
 
 ## Latest builds, Nov to Dec 2026
 
@@ -31,11 +35,11 @@ Official website: **https://saano-io.pages.dev/**
 
 **What SAANO builds:** AI agents and MCP tools that cite evidence and refuse to guess · real-time and embedded control for critical sites · privacy-first on-device AI · browser tools that keep the data on the user's machine.
 
-**Frutos is open to:** senior 5G core, IMS and solutions-architect roles (remote or across Africa) · consulting on RCA, vendor escalations and site energy · hackathon teams on AI-agent security, telecom and infrastructure.
+**Frutos is open to:** senior 5G core, IMS, fintech and solutions-architect roles, including forward deployed engineering (remote or across Africa) · consulting on outage prevention, RCA, payment failures, vendor escalations and site energy · hackathon teams on AI-agent security, telecom and infrastructure.
 
 ## 235 telecom tools, all open to try
 
-**[Open the tools](https://saano-io.pages.dev/tools/)**. Each one opens on a worked example, so you see the answer before you bring a file. Then add your own export: three runs per tool are free, and a [3-day code](https://wa.me/250788312423?text=Muraho%20Frutos.%20Please%20send%20me%20a%203-day%20trial%20code.) opens more. The file is read in your browser and never uploaded.
+**[Open the tools](https://saano-io.pages.dev/tools/)**. Each one opens with its answer already worked out on a sample. Then add your own file, or change the figures and type rows yourself: everything is read in your browser and never uploaded. Free to try: every sample, three runs on your own files, then a [free 3-day code](https://wa.me/250788312423?text=Muraho%20Frutos.%20Please%20send%20me%20a%203-day%20trial%20code.).
 
 <a href="https://saano-io.pages.dev/tools/"><img src="domains-festive.svg" alt="235 telecom tools in 30 families: Core network 19, VoLTE and VoNR 10, Charging and billing 5, Messaging 9, USSD and mobile money 3, SIM and subscriber life 9, Call record analysis 10, Compliance and regulation 18, Network audit 10, Network security 12, Radio planning 8, Radio performance 10, Network configuration 6, Radio capacity sharing 6, Alarms and faults 6, Operations and sites 6, Daily patrol 10, Paging 6, Overload and priority 6, Core integration 10, Prepaid voice and CAMEL 5, Value added services 5, Telco cloud 6, Network automation 6, Peak season 6, Restore and changeover 3, Executive desk 6, Management view 7, Value briefs 2, Quick checks 10" width="100%"></a>
 
@@ -78,6 +82,20 @@ Official website: **https://saano-io.pages.dev/**
 What each one does: [the full list](https://github.com/saano-io/telco-portfolio#readme).
 </details>
 
+## Nine checks for banks, payment firms and mobile money
+
+| Check | What you get |
+|---|---|
+| **[Payment Failure Decoder](https://saano-io.pages.dev/tools/payment-decoder/)** | Why card, ATM and instant transfers fail, whose side each failure is on, and the value |
+| **[Settlement Checker](https://saano-io.pages.dev/tools/settlement/)** | Your daily traffic or settlement totals against a partner's or a switch's report, each difference valued |
+| **[Collections Reconciler](https://saano-io.pages.dev/tools/reconciler/)** | A mobile-money or bank statement reconciled against your ledger |
+| **[SIM-Swap Risk Window](https://saano-io.pages.dev/tools/sim-swap-window/)** | Which SIM swaps, device changes and PIN resets were followed by money leaving the account, and how fast |
+| **[OTP & SMS Delivery Lens](https://saano-io.pages.dev/tools/otp-lens/)** | How many one-time passwords and alerts reach the phone in time, network by network |
+| **[Channel Journey X-ray](https://saano-io.pages.dev/tools/channel-xray/)** | Where customers fall out of your USSD or app journey, and what it costs you |
+| **[Agent Float](https://saano-io.pages.dev/tools/agent-float/)** | Which agents ran short of e-float, the failed transactions and their value, and where to rebalance first |
+| **[ATM Uptime](https://saano-io.pages.dev/tools/atm-uptime/)** | How much of the month each ATM was out of service, why, and when cash runs out |
+| **[Portfolio at Risk](https://saano-io.pages.dev/tools/par-lens/)** | How much of the loan book is past due, and which branches, officers and products carry the money at risk |
+
 ## More checks that run in your browser
 
 | Tool | What you get | Open |
@@ -92,7 +110,7 @@ What each one does: [the full list](https://github.com/saano-io/telco-portfolio#
 | **Site Energy Baseline** | Measured energy and emissions baseline per site, fuel-loss sites flagged | [Run it](https://saano-io.pages.dev/tools/site-energy/) |
 
 <details>
-<summary><b>Payments, banking, insurance, utilities, transport and ERP</b></summary>
+<summary><b>Insurance, energy, utilities, transport, revenue assurance and ERP</b></summary>
 
 | Sector | Tools |
 |---|---|
@@ -108,6 +126,8 @@ What each one does: [the full list](https://github.com/saano-io/telco-portfolio#
 
 | You have | SAANO delivers |
 |---|---|
+| A network or payment service that must not let customers down | Next Outage Review: its weak points ranked by money at risk, and what to change first with its rollback, in **5 working days** |
+| Failed payments, settlement gaps or losses after SIM swaps | The failures by cause and value, your ledger matched against the partner, and the risky windows named |
 | An attach, VoLTE, session or handover failure nobody can close | Written root cause with first deviation, cause value, fix, rollback and verification, in **3 days** |
 | A vendor escalation, RFP or due-diligence question | Vendor-neutral second opinion, deepest on ZTE and Ericsson, with Nokia and Huawei experience |
 | Diesel sites, battery failures, a climate-finance proposal | Measured site-energy baseline and MRV your funder can check |
@@ -115,7 +135,7 @@ What each one does: [the full list](https://github.com/saano-io/telco-portfolio#
 | A recurring analysis your engineers do by hand | A browser tool built for your data, like the ones above |
 | An AI agent or automation your team must be able to trust | Evidence-locked agents and MCP tools with tests, like Isaano RCA |
 
-**Start:** send one trace, alarm export or KPI file to **[saanoainetworks@gmail.com](mailto:saanoainetworks@gmail.com?subject=Root%20cause%20request)** or **[WhatsApp](https://wa.me/250788312423?text=Muraho%20Frutos.%20I%20have%20a%20network%20issue%20to%20look%20at.)**. You get the scope and a fixed price before any work starts.
+**Start:** for a review, tell us the network or payment service; for an incident, send one trace, alarm export or KPI file. Write to **[saanoainetworks@gmail.com](mailto:saanoainetworks@gmail.com?subject=Root%20cause%20request)** or **[WhatsApp](https://wa.me/250788312423?text=Muraho%20Frutos.%20I%20have%20a%20network%20issue%20to%20look%20at.)**. You get the scope and a fixed price before any work starts.
 
 ---
 
