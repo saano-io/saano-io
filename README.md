@@ -18,7 +18,7 @@ Official website: **https://saano-io.pages.dev/**
 
 <a href="https://saano-io.pages.dev/?via=gh-case#prices"><img src="case-festive.svg" alt="One case, three days: send one file; day 1 first deviation, day 2 cause proven, day 3 written report with fix, rollback and checks. RWF 1,500,000 or USD 1,000." width="100%"></a>
 
-**[Fixed prices](https://saano-io.pages.dev/#prices):** root cause in 3 days RWF 1,500,000 (USD 1,000) · VoLTE and 3G switch-off pilot RWF 2,500,000 (USD 1,700) · energy baseline and MRV RWF 5,000,000 (USD 3,300) · 5G hands-on training RWF 2,000,000 (USD 1,300). All the tools open on the site: RWF 300,000 a month per organisation, USD 200 outside Rwanda, cancel any month. [Field answers](https://saano-io.pages.dev/answers/) on VoLTE, EPS fallback, 5G registration and the 3G switch-off. Book: [The Evidence-Locked Telecom RCA Field Guide](https://leanpub.com/telecom-rca-field-guide) on Leanpub.
+**[Fixed prices](https://saano-io.pages.dev/#prices):** Next Outage Review, your weak points ranked by money at risk, in 5 working days RWF 2,500,000 (USD 1,700) · root cause in 3 days RWF 1,500,000 (USD 1,000) · VoLTE and 3G switch-off pilot RWF 2,500,000 (USD 1,700) · energy baseline and MRV RWF 5,000,000 (USD 3,300) · 5G hands-on training RWF 2,000,000 (USD 1,300). All the tools open on the site: RWF 300,000 a month per organisation, USD 200 outside Rwanda, cancel any month. [Field answers](https://saano-io.pages.dev/answers/) on VoLTE, EPS fallback, 5G registration and the 3G switch-off. Book: [The Evidence-Locked Telecom RCA Field Guide](https://leanpub.com/telecom-rca-field-guide) on Leanpub.
 
 ## Latest builds, Nov to Dec 2026
 
