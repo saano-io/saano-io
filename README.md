@@ -82,6 +82,17 @@ Behind it: **Isaano**, an evidence-locked root-cause engine, [235 telecom tools]
 What each one does: [the full list](https://github.com/saano-io/telco-portfolio#readme).
 </details>
 
+## Also from SAANO: before it fails, stolen phones, and training
+
+| Page | What it is |
+|---|---|
+| **[SAANO Stormkeel](https://saano-io.pages.dev/stormkeel/)** | 25 checks to make before a mobile core fails, each with a sample result |
+| **[SAANO Airkeel](https://saano-io.pages.dev/airkeel/)** | 25 checks to make before a SIM update, a roaming list or an eSIM launch goes out |
+| **[SAANO Rightful EIR](https://saano-io.pages.dev/eir/)** | A phone register for 2G, 3G, 4G and 5G: the network, a buyer, a bank and the police each get only the answer they may have. Try it on the page |
+| **[The Handover](https://saano-io.pages.dev/training/)** | 2G to 5G training told as one 24-hour shift: 72 lessons, 22 paths. Try the first page |
+
+Tested in the lab on samples and simulated switches, not yet on a live network. These four are shown on their pages; their files are not in this repository. © 2026 SAANO AI NETWORKS LTD. All rights reserved.
+
 ## Nine checks for banks, payment firms and mobile money
 
 | Check | What you get |
