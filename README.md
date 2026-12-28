@@ -150,4 +150,6 @@ Tested in the lab on samples and simulated switches, not yet on a live network. 
 
 ---
 
+SAANO™, SAANO Answermast™, SAANO Stormkeel™, SAANO Airkeel™, SAANO Rightful EIR™, Isaano™ and the SAANO tool names are names of SAANO AI NETWORKS LTD, Kigali. © 2026 SAANO AI NETWORKS LTD and Frutos Kamanzi. All rights reserved. [Names and copyright](https://saano-io.pages.dev/names/)
+
 <sub>SAANO AI NETWORKS LTD · Kigali, Rwanda · English · Français · Kiswahili · Kinyarwanda · Remote and on-site across Africa<br>Founder: Frutos Kamanzi</sub>
