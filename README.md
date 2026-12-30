@@ -39,7 +39,7 @@ Behind it: **Isaano**, an evidence-locked root-cause engine, [235 telecom tools]
 
 ## 235 telecom tools, all open to try
 
-**[Open the tools](https://saano-io.pages.dev/tools/)**. Each one opens with its answer already worked out on a sample. Then add your own file, or change the figures and type rows yourself: everything is read in your browser and never uploaded. Free to try: every sample, three runs on your own files, then a [free 3-day code](https://wa.me/250788312423?text=Muraho%20Frutos.%20Please%20send%20me%20a%203-day%20trial%20code.).
+**[Open the tools](https://saano-io.pages.dev/tools/)**. Each one opens with its answer already worked out on a sample. Then add your own file, or change the figures and type rows yourself: everything is read in your browser and never uploaded.
 
 <a href="https://saano-io.pages.dev/tools/"><img src="domains-festive.svg" alt="235 telecom tools in 30 families: Core network 19, VoLTE and VoNR 10, Charging and billing 5, Messaging 9, USSD and mobile money 3, SIM and subscriber life 9, Call record analysis 10, Compliance and regulation 18, Network audit 10, Network security 12, Radio planning 8, Radio performance 10, Network configuration 6, Radio capacity sharing 6, Alarms and faults 6, Operations and sites 6, Daily patrol 10, Paging 6, Overload and priority 6, Core integration 10, Prepaid voice and CAMEL 5, Value added services 5, Telco cloud 6, Network automation 6, Peak season 6, Restore and changeover 3, Executive desk 6, Management view 7, Value briefs 2, Quick checks 10" width="100%"></a>
 
